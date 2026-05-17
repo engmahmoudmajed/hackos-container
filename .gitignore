@@ -1,0 +1,11 @@
+# Ignore Burp Suite auto-saved states and backups
+*.state
+*.bak
+burp_*.log
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore any local configurations or downloads
+/tmp/
